@@ -1,0 +1,16 @@
+# Python environment (rebuild with: pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Local MCP registration with your own paths (copy .mcp.json.example)
+.mcp.json
+
+# Vectorworks drawings and backups
+*.vwx
+*.bak
+
+# Generated images and test output
+exports/
+house_output/
+tests/_out/
